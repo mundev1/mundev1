@@ -5,6 +5,12 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&width=550&height=80&lines=Full-Stack+%26+Backend+Engineer;Java+%7C+Python+%7C+C%2B%2B+%7C+Spring+Boot;Building+scalable+systems+%26+ML+solutions)](https://git.io/typing-svg)
 
 <p align="center">
+  <a href="https://mundev-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/mundev-anuj-tomar-940342326/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/mundev1">
     <img src="https://komarev.com/ghpvc/?username=mundev1&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile Views" />
   </a>
@@ -24,10 +30,12 @@
 ```yaml
 name: Mundev Anuj Tomar
 role: Full-Stack & Backend Software Engineer
+portfolio: https://mundev-portfolio.vercel.app
 interests: [Distributed Systems, Cloud Architectures, Machine Learning, Game Engines]
 philosophy: "Writing clean, performant, and maintainable software from low-level systems to full-stack products."
 ```
 
+-  **Portfolio Website**: Live at [mundev-portfolio.vercel.app](https://mundev-portfolio.vercel.app) — built with Next.js & Tailwind CSS ([Source](./portfolio)).
 -  **Currently Building**: [MS Admission Assistant](https://github.com/mundev1/ms-admission-assistant) — a full-stack decision-matrix platform with Spring Boot & Python data scrapers.
 -  **Fun Project**: Built [Tetrix](https://github.com/mundev1/tetrix) — a complete Tetris game engine written from scratch in modern **C++**.
 -  **Exploring & Honing**: Advanced Distributed Systems, Spring Cloud, High-Concurrency APIs, and Cloud Infrastructure.
@@ -69,6 +77,7 @@ philosophy: "Writing clean, performant, and maintainable software from low-level
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :---: |
+|  **Developer Portfolio** | Personal dark developer-first portfolio showcasing featured projects, AI internship, and stack. | `Next.js` `TypeScript` `Tailwind CSS` | [Live](https://mundev-portfolio.vercel.app) · [Code →](./portfolio) |
 |  **MS Admission Matrix** | Intelligent compatibility engine evaluating applicants against global graduate admission criteria. | `Spring Boot 3` `Python` `REST` `Docker` | [View Code →](https://github.com/mundev1/ms-admission-assistant) |
 |  **Tetrix** | Feature-rich Tetris game engine implemented in modern C++ emphasizing game loop mechanics & clean architecture. | `C++` `Makefile` `Systems` | [View Code →](https://github.com/mundev1/tetrix) |
 |  **Chest Disease Prediction** | Deep learning and computer vision diagnostic system identifying pulmonary conditions. | `Python` `TensorFlow/PyTorch` `ML` | [View Code →](https://github.com/mundev1/chest-disease-prediction) |
